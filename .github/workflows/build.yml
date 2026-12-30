@@ -22,7 +22,7 @@ jobs:
         run: |
           APKSIGNER=$(ls $ANDROID_HOME/build-tools/*/apksigner | sort -V | tail -1)
           $APKSIGNER verify --print-certs app/build/outputs/apk/debug/app-debug.apk | tee cert.txt
-          grep -q 1c15ee009d8e138108fc372fb94dcabdaeada3ed6f6d523fef3f1f3002b244b0 cert.txt || { echo "Wrong sign key"; exit 1; }
+          grep -q 03e14314157f73651423d5fcaee1386ab6839a2ae11ca6023d0f4563471032e3 cert.txt || { echo "Wrong sign key"; exit 1; }
       - uses: actions/upload-artifact@v4
         with:
           name: PopDock-apk
