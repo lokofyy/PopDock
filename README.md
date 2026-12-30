@@ -2,7 +2,7 @@
 
 Open one app, or a whole group, in Android Bubbles.
 
-![PopDock main screen and settings (design preview)](preview.png)
+![PopDock settings and selection sheets (design preview)](preview.png)
 
 *Design preview, not a device screenshot.*
 
@@ -11,8 +11,8 @@ Open one app, or a whole group, in Android Bubbles.
 - Open apps in floating Bubbles
 - Groups: Quick launch, Work and Play, each with Open all and Close all
 - App search
-- Edge handle for quick access
-- Auto, Light and Dark appearance (Android 12+)
+- 10 fonts, style colors and Solid, Frosted or Mono black effects
+- Auto, Light, Dark and AMOLED appearance
 - Themed icon (Android 13+)
 
 ## Requirements
